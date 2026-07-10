@@ -1,0 +1,38 @@
+/*
+Theme Name:   Redtop Consultancy
+Theme URI:    https://redtopconsultancy.co.ke
+Author:       Redtop Consultancy Ltd
+Author URI:   https://redtopconsultancy.co.ke
+Description:  A modern, animated WordPress theme for Redtop Consultancy. Features a full hero section, services grid, operations, shop/payment section, testimonials, contact form, and PesaPal-ready checkout modal. Fully customisable via the WordPress Customizer, Elementor, or any page builder.
+Version:      1.0.0
+Requires at least: 6.0
+Tested up to: 6.5
+Requires PHP: 7.4
+License:      GNU General Public License v2 or later
+License URI:  http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain:  redtop
+Tags:         one-page, business, dark, custom-colors, custom-logo, custom-menu, featured-images, footer-widgets, full-width-template, translation-ready, block-patterns
+
+This theme is built for Redtop Consultancy Ltd.
+*/
+
+/* ===================================================
+   DESIGN TOKENS — edit here to restyle the whole site
+   =================================================== */
+:root {
+  --red:         #DC2626;
+  --red-dark:    #B91C1C;
+  --red-light:   #FF4D4D;
+  --red-glow:    rgba(220,38,38,0.25);
+  --dark:        #0A0A0F;
+  --dark2:       #12121A;
+  --dark3:       #1C1C28;
+  --light-bg:    #F6F6FA;
+  --white:       #FFFFFF;
+  --text-muted:  #9898B8;
+  --border:      rgba(255,255,255,0.08);
+  --border-light:#E2E2EE;
+  --r:           14px;
+  --ease:        cubic-bezier(0.4,0,0.2,1);
+  --spring:      cubic-bezier(0.34,1.56,0.64,1);
+}
